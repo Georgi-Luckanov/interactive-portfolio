@@ -1,8 +1,6 @@
 h1
 {
     color: red;
-    padding: 300px;
-    margin: 300px;
 }
 .circle-border 
 {
@@ -26,12 +24,7 @@ body
 {
   margin: 0;
   padding: 0;
-  height: 300vh;
-
-}
-body
-{
-    background-image: url("images/background.jpg");
+  background-image: url("images/background.jpg");
 }
 body
 {
@@ -51,4 +44,15 @@ body
 .face-right
 {
     scale: -1 1;
+}
+main
+{
+    display: flex;
+}
+section 
+{
+    width: 100vw;
+    height: 100vh; 
+    background-size: cover;
+    flex-shrink: 0;
 }
