@@ -24,9 +24,10 @@ body
 {
   margin: 0;
   padding: 0;
-  background-image: url("images\\mountains.jfif"), url("images\\village.jfif");
+  background-image: url("images\\village.png"),url("images\\clouds.png"), url("images\\mountains.png");
   background-repeat: repeat-x;
-  background-attachemnt: fixed;
+  background-size: auto 100vh;
+  background-attachment: fixed;
 }
 
 #avatar 
