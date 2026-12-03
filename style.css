@@ -2,56 +2,53 @@ h1
 {
     color: red;
 }
-.circle-border 
-{
-    width: 320px;
-    border: 1px solid yellow;
-    border-radius: 15%;
-}
-.circle-border-avatar
-{
-    width: 200px;
-    border: 1px solid yellow;
-    border-radius: 100%;
-}
+
 html
 {
     margin: 0;
     padding: 0;
     scrollbar-width: none;
 }
+
 body
 {
-  margin: 0;
-  padding: 0;
-  background-image: url("images\\village.png"),url("images\\clouds.png"), url("images\\mountains.png");
-  background-repeat: repeat-x;
-  background-size: auto 100vh;
-  background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    background-image:
+        url("images\\Untitled design (1).png"),
+        url("images\\mountains.png");
+    background-repeat: repeat-x;
+    background-size: auto 100vh;
+    background-attachment: fixed;
 }
 
-#avatar 
+.circle-border
 {
-    bottom: 2em;
-    left: 2em;
-    position: fixed;
+    width: 10em;
+    border: 1px solid red;
+    border-radius: 15%;
 }
-@keyframes bobbing
-{
-    from { transform: translateY(0); }
-    to   { transform: translateY(-10px); }
-}
+
 .face-right
 {
     scale: -1 1;
 }
+
+#avatar
+{
+    bottom: 0em;
+    left: 2em;
+    position: fixed;
+}
+
 main
 {
-    display: flex;
+    display:flex;
 }
-section 
+
+section
 {
     width: 100vw;
-    height: 100vh; 
+    height: 100vh;
     flex-shrink: 0;
 }
